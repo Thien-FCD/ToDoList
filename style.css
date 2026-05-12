@@ -1,0 +1,85 @@
+/* Tổng thể ứng dụng */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    background-color: #f4f4f9;
+}
+
+.todo-app {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+}
+
+/* Căn chỉnh ô nhập liệu và nút Add */
+.input-container {
+    display: flex;
+    gap: 10px; /* Khoảng cách giữa input và button */
+    margin-bottom: 20px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+}
+
+#addTaskButton {
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Định dạng danh sách li */
+ul {
+    list-style: none; /* Bỏ dấu chấm tròn mặc định */
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    transition: 0.2s;
+}
+
+li:hover {
+    background-color: #f9f9f9;
+}
+
+/* Chữ trong task */
+.task-item {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Nút Delete */
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
